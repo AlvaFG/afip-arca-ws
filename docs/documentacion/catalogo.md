@@ -35,7 +35,7 @@ Carta de Porte Electrónica (WSCPE)
 
 Manual del desarrollador:
 
-- [Versión 2.2.1](/ws/documentos/manual-wscpe.pdf)
+- [Versión 2.2.2](/ws/documentos/manual-wscpe.pdf)
 
 Certificados DNRPA (WSCTA)
 
@@ -171,7 +171,32 @@ Liquidación de Tabaco Verde (WSLTV)
 
 Liquidación Primaria de Granos (WSLPG)
 
-- [Manual para el desarrollador V. 1.25](/ws/WSLiquiGranos/manual-wslpg.pdf)
+- [Manual para el desarrollador V. 1.25](/ws/WSLiquiGranos/manual-wslpg-1-25.pdf)
+- [Manual para el desarrollador V. 1.24](/ws/WSLiquiGranos/manual_wslpg_1.24.pdf)
+- [Manual para el desarrollador V. 1.23](/ws/WSLiquiGranos/manual_wslpg_1.23.pdf)
+- [Manual para el desarrollador V. 1.22](/ws/WSLiquiGranos/manual_wslpg_1.22.pdf)
+- [Manual para el desarrollador V. 1.21](/ws/WSLiquiGranos/manual_wslpg_1.21.pdf)
+- [Manual para el desarrollador V. 1.20](/ws/WSLiquiGranos/manual-wslpg-120.pdf)
+- [Manual para el desarrollador V. 1.19](/ws/WSLiquiGranos/manual_wslpg_1.19.pdf)
+- [Manual para el desarrollador V. 1.18](/ws/WSLiquiGranos/manual_wslpg_1.18.pdf)
+- [Manual para el desarrollador V. 1.17](/ws/WSLiquiGranos/manual_wslpg_1.17.pdf)
+- [Manual para el desarrollador V. 1.16](/ws/WSLiquiGranos/manual_wslpg_1.16.pdf)
+- [Manual para el desarrollador V. 1.15](/ws/WSLiquiGranos/manual_wslpg_1.15.pdf)
+- [Manual para el desarrollador V. 1.14](/ws/WSLiquiGranos/manual_wslpg_1.14.pdf)
+- [Manual para el desarrollador V. 1.13](/ws/WSLiquiGranos/manual_wslpg_1.13.pdf)
+- [Manual para el desarrollador V. 1.12](/ws/WSLiquiGranos/ManualrWSLPGV112.pdf)
+- [Manual para el desarrollador V. 1.11](/ws/WSLiquiGranos/ManualrWSLPGV111.pdf)
+- [Manual para el desarrollador V. 1.10](/ws/WSLiquiGranos/ManualDelDesarrolladorWSLPGV110.pdf)
+- [Manual para el desarrollador V. 1.9](/ws/WSLiquiGranos/ManualDelDesarrolladorWSLPGV19.pdf)
+- [Manual para el desarrollador V. 1.8](/ws/WSLiquiGranos/ManualDelDesarrolladorWSLPGV18.pdf)
+- [Manual para el desarrollador V. 1.7](/ws/WSLiquiGranos/ManualDelDesarrolladorWSLPGV17.pdf)
+- [Manual para el desarrollador V. 1.6](/ws/WSLiquiGranos/ManualDelDesarrolladorWSLPGV16.pdf)
+- [Manual para el desarrollador V. 1.5](/ws/WSLiquiGranos/ManualDelDesarrolladorWSLPGV15.pdf)
+- [Manual para el desarrollador V. 1.4](/ws/WSLiquiGranos/ManualDelDesarrolladorWSLPGV14.pdf)
+- [Manual para el desarrollador V. 1.3](/ws/WSLiquiGranos/ManualDelDesarrolladoWSLPGV13.pdf)
+- [Manual para el desarrollador V. 1.2](/ws/WSLiquiGranos/ManualDelDesarrolladoWSLPGV12.pdf)
+- [Manual para el desarrollador V. 1.1](/ws/WSLiquiGranos/ManualDelDesarrolladorWSLPGV11.pdf)
+- [Manual para el desarrollador V. 1](/ws/WSLiquiGranos/ManualDelDesarrolladorWSLPGV1.pdf)
 
 **Ejemplos:**
 
